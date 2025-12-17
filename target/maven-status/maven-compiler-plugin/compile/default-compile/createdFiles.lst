@@ -1,0 +1,13 @@
+org\stu\englishstudybyself\config\OllamaConfig.class
+org\stu\englishstudybyself\config\PromptTemplateConfig.class
+org\stu\englishstudybyself\entity\Word.class
+org\stu\englishstudybyself\dto\OllamaResponse.class
+org\stu\englishstudybyself\service\OllamaService.class
+org\stu\englishstudybyself\controller\AiController.class
+org\stu\englishstudybyself\EnglishStudyBySelfApplication.class
+org\stu\englishstudybyself\repository\WordRepository.class
+org\stu\englishstudybyself\config\RestTemplateConfig.class
+org\stu\englishstudybyself\config\CorsConfig.class
+org\stu\englishstudybyself\controller\WordImportController.class
+org\stu\englishstudybyself\service\WordImportService.class
+org\stu\englishstudybyself\dto\OllamaRequest.class

@@ -1,0 +1,13 @@
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\config\CorsConfig.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\config\OllamaConfig.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\config\PromptTemplateConfig.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\config\RestTemplateConfig.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\controller\AiController.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\controller\WordImportController.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\dto\OllamaRequest.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\dto\OllamaResponse.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\EnglishStudyBySelfApplication.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\entity\Word.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\repository\WordRepository.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\service\OllamaService.java
+D:\EnglishStudyWeb\EnglishStudyBySelf\src\main\java\org\stu\englishstudybyself\service\WordImportService.java
